@@ -1,0 +1,16 @@
+{
+    "name": "rentease/tenant-management-system",
+    "description": "RentEase - Web-based Tenant Management System",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.4",
+        "dompdf/dompdf": "^3.1",
+        "phpmailer/phpmailer": "^6.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "RentEase\\": "pages/"
+        }
+    }
+}

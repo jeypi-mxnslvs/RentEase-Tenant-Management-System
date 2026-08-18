@@ -1,0 +1,42 @@
+# Environment & Sensitive Config
+.env
+.env.local
+.env.*.local
+pages/includes/config.local.php
+
+# Composer dependencies
+/vendor/
+
+# User uploads and runtime generated files
+pages/images/IMG-*
+pages/tenant/guest_logging_process/pdfs/*.pdf
+!pages/tenant/guest_logging_process/pdfs/.gitkeep
+pages/tenant/guest_logging_process/qrcodes/*.png
+!pages/tenant/guest_logging_process/qrcodes/.gitkeep
+
+# Operating System & Editor Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE & Editor Settings
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# Logs & Temporary Files
+*.log
+error_log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tmp
+*.bak
